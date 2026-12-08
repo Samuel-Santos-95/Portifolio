@@ -4,6 +4,8 @@ Personal portfolio site of Samuel Santos, full stack developer focused on backen
 
 Live: https://samuel-santos-portfolio.vercel.app
 
+Changes pushed to `main` are deployed by Vercel.
+
 ## Stack
 
 - Plain HTML, CSS and JavaScript (no build step)
